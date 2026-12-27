@@ -1,0 +1,92 @@
+{
+  "experiment": "llama31_zeroshot",
+  "model": "/proj/uppmax2026-1-225/models/llama-model",
+  "args": {
+    "model": "llama31",
+    "model_path": "/proj/uppmax2026-1-225/models/llama-model",
+    "exp": "zeroshot",
+    "pilot": false,
+    "data_dir": "/home/rata2388/RnD/data_splits",
+    "out_dir": "/home/rata2388/RnD/results",
+    "tag": "",
+    "skip_done": true,
+    "epochs": 3,
+    "lr": 0.0002,
+    "train_bs": 4,
+    "grad_accum": 4,
+    "eval_bs": 16,
+    "max_text_tokens": 200,
+    "lora_r": 16,
+    "no_4bit": false,
+    "no_grad_ckpt": false,
+    "seed": 42,
+    "load_4bit": true,
+    "model_key": "llama31"
+  },
+  "results": {
+    "hinglish_test": {
+      "n": 900,
+      "accuracy": 0.5111111111111111,
+      "macro_f1": 0.46695976314746607,
+      "f1_per_class": {
+        "negative": 0.681265206812652,
+        "neutral": 0.39600665557404324,
+        "positive": 0.32360742705570295
+      },
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          280,
+          18,
+          2
+        ],
+        [
+          167,
+          119,
+          14
+        ],
+        [
+          75,
+          164,
+          61
+        ]
+      ],
+      "pred_distribution": {
+        "negative": 522,
+        "neutral": 301,
+        "positive": 77
+      }
+    },
+    "taglish_test": {
+      "n": 900,
+      "accuracy": 0.5422222222222223,
+      "macro_f1": 0.49982478397746477,
+      "f1_per_class": {
+        "negative": 0.6880856760374833,
+        "neutral": 0.5071633237822349,
+        "positive": 0.30422535211267604
+      },
+      "confusion_matrix_rows_true_cols_pred": [
+        [
+          257,
+          43,
+          0
+        ],
+        [
+          122,
+          177,
+          1
+        ],
+        [
+          68,
+          178,
+          54
+        ]
+      ],
+      "pred_distribution": {
+        "negative": 447,
+        "neutral": 398,
+        "positive": 55
+      }
+    }
+  }
+}
