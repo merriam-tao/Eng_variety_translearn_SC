@@ -1,0 +1,25 @@
+# Local settings
+config.env
+.env
+
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+hf_cache/
+
+# Model weights and adapters
+models/
+*.safetensors
+*.bin
+*.pt
+
+# Job outputs (keep the empty logs folder)
+results/
+logs/*
+!logs/.gitkeep
+*.out
+*.err
+
+# Data: remove this line only if you are allowed to publish the CSV files
+data/data_splits/
