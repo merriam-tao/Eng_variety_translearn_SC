@@ -93,7 +93,7 @@ The experiments were run on UPPMAX with Python 3.11.3 and an NVIDIA H100 GPU.
    `poetry config virtualenvs.in-project true && poetry install`
 2. On a login node, download SEA-LION into `hf_cache/` (or your `HF_CACHE_DIR`)
    and Llama into a local folder. Compute jobs run offline.
-3. Add the data as described in [data/README.md](data/README.md).
+3. Raw data can be drawn as described in [data/README.md](data/README.md) and with the notebook code, the resampled split-data are available in data/splits_data/*.
 4. Run `cp config.example.env config.env`, then set `LLAMA_DIR`.
 
 ## Running the experiments
@@ -123,7 +123,6 @@ Each run folder contains `summary.json`, `metrics_<test set>.json` and
 
 ## Data
 
-See [data/README.md](data/README.md) for file names and format. Datasets are not
-included in this repository.
+See [data/README.md](data/README.md) for file names and format. Splits_data are ready in this repository for reproducible work.
 
 ## Licence
